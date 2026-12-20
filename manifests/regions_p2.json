@@ -1,0 +1,139 @@
+{
+  "regions": [
+    {
+      "scroll": "PHerc1447",
+      "volume_id": "20250521151220",
+      "z_range": [
+        13282,
+        13791
+      ],
+      "note": "TRAIN PHerc1447 w058 r0=3072 c0=2048"
+    },
+    {
+      "scroll": "PHerc1447",
+      "volume_id": "20250521151220",
+      "z_range": [
+        13791,
+        14333
+      ],
+      "note": "TRAIN PHerc1447 w058 r0=3584 c0=1536"
+    },
+    {
+      "scroll": "PHerc1447",
+      "volume_id": "20250521151220",
+      "z_range": [
+        11331,
+        11843
+      ],
+      "note": "TRAIN PHerc1447 w058 r0=1024 c0=2560"
+    },
+    {
+      "scroll": "PHerc1447",
+      "volume_id": "20250521151220",
+      "z_range": [
+        13302,
+        13912
+      ],
+      "note": "TRAIN PHerc1447 w060 r0=3072 c0=1536"
+    },
+    {
+      "scroll": "PHerc1447",
+      "volume_id": "20250521151220",
+      "z_range": [
+        11782,
+        12296
+      ],
+      "note": "TRAIN PHerc1447 w060 r0=1536 c0=3072"
+    },
+    {
+      "scroll": "PHerc0800",
+      "volume_id": "20250521135224",
+      "z_range": [
+        11637,
+        12142
+      ],
+      "note": "TRAIN PHerc0800 s0 r0=1024 c0=512"
+    },
+    {
+      "scroll": "PHerc0800",
+      "volume_id": "20250521135224",
+      "z_range": [
+        11587,
+        12090
+      ],
+      "note": "TRAIN PHerc0800 s1 r0=1024 c0=512"
+    },
+    {
+      "scroll": "PHerc0841",
+      "volume_id": "20250821151531",
+      "z_range": [
+        14477,
+        14986
+      ],
+      "note": "TRAIN PHerc0841 w00 r0=2048 c0=2560"
+    },
+    {
+      "scroll": "PHerc0841",
+      "volume_id": "20250821151531",
+      "z_range": [
+        13027,
+        13587
+      ],
+      "note": "TRAIN PHerc0841 w00 r0=512 c0=3072"
+    },
+    {
+      "scroll": "PHerc0841",
+      "volume_id": "20250821151531",
+      "z_range": [
+        15158,
+        15762
+      ],
+      "note": "TRAIN PHerc0841 w00 r0=3072 c0=3072"
+    },
+    {
+      "scroll": "PHerc1447",
+      "volume_id": "20250521151220",
+      "z_range": [
+        11833,
+        12377
+      ],
+      "note": "VAL PHerc1447 w062 r0=1536 c0=2048"
+    },
+    {
+      "scroll": "PHerc1447",
+      "volume_id": "20250521151220",
+      "z_range": [
+        12229,
+        12729
+      ],
+      "note": "VAL PHerc1447 w062 r0=2048 c0=3584"
+    },
+    {
+      "scroll": "PHerc0211",
+      "volume_id": "20250821151803",
+      "z_range": [
+        7890,
+        8529
+      ],
+      "note": "TEST PHerc0211 cropA (Phase 1 exact) r0=400 c0=3900"
+    },
+    {
+      "scroll": "PHerc0211",
+      "volume_id": "20250821151803",
+      "z_range": [
+        8494,
+        9001
+      ],
+      "note": "TEST PHerc0211 cropB r0=1024 c0=4096"
+    },
+    {
+      "scroll": "PHerc0139",
+      "volume_id": "20250728140407",
+      "z_range": [
+        4322,
+        4956
+      ],
+      "note": "TEST PHerc0139 w039 (Phase 1 exact, human labels) r0=4300 c0=2400"
+    }
+  ]
+}

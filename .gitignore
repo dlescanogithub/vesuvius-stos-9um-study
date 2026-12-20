@@ -1,0 +1,36 @@
+# Never commit scroll data, derived arrays, images, checkpoints or archives (CC BY-NC 4.0)
+*.npy
+*.npz
+*.tif
+*.tiff
+*.png
+*.jpg
+*.jpeg
+*.pt
+*.pth
+*.ckpt
+*.zarr
+*.tifxyz
+*.tgz
+*.tar
+*.tar.gz
+*.zip
+discovery_cache/
+data/
+preds/
+human_crops/
+checkpoints/
+figures/
+work_*/
+
+# Secrets / logs
+.env
+.env.*
+*.log
+*.pem
+id_*
+
+# Python
+__pycache__/
+*.pyc
+.venv/

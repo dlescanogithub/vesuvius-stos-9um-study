@@ -1,0 +1,125 @@
+{
+  "limits": [
+    "reserved start is floor(2*Z/3) of the listed volume's level-0 z size, a conservative reading of 'the highest 1/3 of that listed volume's z-voxel range'; the organisers' boundary is authoritative",
+    "another scan of the same physical region is only checked through a published catalog registration; without one the region is unknown",
+    "regions are compared by z only; a tifxyz meta.json bbox covers the whole mesh",
+    "profile checks rely on published training lists; 'clear' means no Grand Prize scroll (or no reserved z-range) in the documented data, not an audit of the weights"
+  ],
+  "profiles": [
+    {
+      "flag": "clear",
+      "limits": [
+        "reserved start is floor(2*Z/3) of the listed volume's level-0 z size, a conservative reading of 'the highest 1/3 of that listed volume's z-voxel range'; the organisers' boundary is authoritative",
+        "another scan of the same physical region is only checked through a published catalog registration; without one the region is unknown",
+        "regions are compared by z only; a tifxyz meta.json bbox covers the whole mesh",
+        "profile checks rely on published training lists; 'clear' means no Grand Prize scroll (or no reserved z-range) in the documented data, not an audit of the weights"
+      ],
+      "models": [
+        {
+          "flag": "clear",
+          "grand_prize_scrolls": [],
+          "key": "reader-v3",
+          "list_complete": false,
+          "model": "domenicor046/reader-v3",
+          "note": "named as allowed on the prize page (reader-v3)",
+          "organiser_allowed": true,
+          "regions": [],
+          "role": "checkpoint",
+          "source": "https://scrollprize.org/prizes (3D Ink Detection Prize, Judging): 'popular team and community models are allowed, alongside DINOVOL: for example reader-v3, reader-v4, ink_9um and the m7 surface prediction model'; Reader V3 model card, domenicor046/reader-v3 (https://huggingface.co/domenicor046/reader-v3): names neither its training list nor its start weights",
+          "status": false,
+          "training_scrolls": []
+        }
+      ],
+      "note": null,
+      "profile_id": "ink_9um@reader-v3",
+      "rules": "https://scrollprize.org/prizes",
+      "status": false
+    }
+  ],
+  "regions": {
+    "counts": {
+      "clear": 3,
+      "overlap (reserved region)": 0,
+      "unknown": 0
+    },
+    "flag": "clear",
+    "limits": [
+      "reserved start is floor(2*Z/3) of the listed volume's level-0 z size, a conservative reading of 'the highest 1/3 of that listed volume's z-voxel range'; the organisers' boundary is authoritative",
+      "another scan of the same physical region is only checked through a published catalog registration; without one the region is unknown",
+      "regions are compared by z only; a tifxyz meta.json bbox covers the whole mesh",
+      "profile checks rely on published training lists; 'clear' means no Grand Prize scroll (or no reserved z-range) in the documented data, not an audit of the weights"
+    ],
+    "regions": [
+      {
+        "flag": "clear",
+        "frame": "listed volume",
+        "grand_prize_volume": "20250821151803",
+        "margin_slices": 4415,
+        "note": "z 7890..8528 leaves 4415 slices before the reserved range z >= 12944 of 20250821151803",
+        "region": {
+          "level": 0,
+          "note": "PHerc0211 seg 20261028201525-crop1711-lines123-v9, 512x512 crop r0=400 c0=3900",
+          "scroll": "PHerc0211",
+          "volume_id": "20250821151803",
+          "z_range": [
+            7890,
+            8529
+          ]
+        },
+        "reserved_z": [
+          12944,
+          19416
+        ],
+        "status": false,
+        "z_in_listed_volume": [
+          7890,
+          8529
+        ]
+      },
+      {
+        "flag": "clear",
+        "frame": "listed volume",
+        "grand_prize_volume": "20250521151220",
+        "margin_slices": 2381,
+        "note": "z 13226..13816 leaves 2381 slices before the reserved range z >= 16198 of 20250521151220",
+        "region": {
+          "level": 0,
+          "note": "PHerc1447 seg 20260928183143-w058, 512x512 crop r0=3000 c0=2000",
+          "scroll": "PHerc1447",
+          "volume_id": "20250521151220",
+          "z_range": [
+            13226,
+            13817
+          ]
+        },
+        "reserved_z": [
+          16198,
+          24297
+        ],
+        "status": false,
+        "z_in_listed_volume": [
+          13226,
+          13817
+        ]
+      },
+      {
+        "flag": "clear",
+        "note": "PHerc0139 is not a Grand Prize scroll: no reserved region",
+        "region": {
+          "level": 0,
+          "note": "PHerc0139 seg 20260302000000-w039, 512x512 crop r0=4300 c0=2400 (human inklabels)",
+          "scroll": "PHerc0139",
+          "volume_id": "20250728140407",
+          "z_range": [
+            4322,
+            4956
+          ]
+        },
+        "status": false
+      }
+    ],
+    "rules": "https://scrollprize.org/prizes",
+    "status": false
+  },
+  "rules": "https://scrollprize.org/prizes"
+}

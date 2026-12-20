@@ -1,0 +1,490 @@
+{
+  "regions": [
+    {
+      "scroll": "PHerc1447",
+      "volume_id": "20250521151220",
+      "z_range": [
+        13286,
+        13778
+      ],
+      "note": "TRAIN PHerc1447_w058 r0=3072 c0=2048"
+    },
+    {
+      "scroll": "PHerc1447",
+      "volume_id": "20250521151220",
+      "z_range": [
+        13787,
+        14331
+      ],
+      "note": "TRAIN PHerc1447_w058 r0=3584 c0=1536"
+    },
+    {
+      "scroll": "PHerc1447",
+      "volume_id": "20250521151220",
+      "z_range": [
+        13263,
+        13714
+      ],
+      "note": "TRAIN PHerc1447_w058 r0=3072 c0=3072"
+    },
+    {
+      "scroll": "PHerc1447",
+      "volume_id": "20250521151220",
+      "z_range": [
+        13396,
+        14009
+      ],
+      "note": "TRAIN PHerc1447_w058 r0=3072 c0=1024"
+    },
+    {
+      "scroll": "PHerc1447",
+      "volume_id": "20250521151220",
+      "z_range": [
+        13306,
+        13898
+      ],
+      "note": "TRAIN PHerc1447_w060 r0=3072 c0=1536"
+    },
+    {
+      "scroll": "PHerc1447",
+      "volume_id": "20250521151220",
+      "z_range": [
+        11788,
+        12288
+      ],
+      "note": "TRAIN PHerc1447_w060 r0=1536 c0=3072"
+    },
+    {
+      "scroll": "PHerc1447",
+      "volume_id": "20250521151220",
+      "z_range": [
+        11292,
+        11782
+      ],
+      "note": "TRAIN PHerc1447_w060 r0=1024 c0=3584"
+    },
+    {
+      "scroll": "PHerc1447",
+      "volume_id": "20250521151220",
+      "z_range": [
+        12227,
+        12713
+      ],
+      "note": "TRAIN PHerc1447_w062 r0=2048 c0=3584"
+    },
+    {
+      "scroll": "PHerc1447",
+      "volume_id": "20250521151220",
+      "z_range": [
+        12706,
+        13200
+      ],
+      "note": "TRAIN PHerc1447_w062 r0=2560 c0=3584"
+    },
+    {
+      "scroll": "PHerc1447",
+      "volume_id": "20250521151220",
+      "z_range": [
+        12235,
+        12713
+      ],
+      "note": "TRAIN PHerc1447_w062 r0=2048 c0=3072"
+    },
+    {
+      "scroll": "PHerc0841",
+      "volume_id": "20250821151531",
+      "z_range": [
+        14477,
+        14970
+      ],
+      "note": "TRAIN PHerc0841_w00 r0=2048 c0=2560"
+    },
+    {
+      "scroll": "PHerc0841",
+      "volume_id": "20250821151531",
+      "z_range": [
+        14316,
+        14893
+      ],
+      "note": "TRAIN PHerc0841_w00 r0=2048 c0=3072"
+    },
+    {
+      "scroll": "PHerc0841",
+      "volume_id": "20250821151531",
+      "z_range": [
+        15164,
+        15755
+      ],
+      "note": "TRAIN PHerc0841_w00 r0=3072 c0=3072"
+    },
+    {
+      "scroll": "PHerc0841",
+      "volume_id": "20250821151531",
+      "z_range": [
+        14753,
+        15335
+      ],
+      "note": "TRAIN PHerc0841_w00 r0=2560 c0=3072"
+    },
+    {
+      "scroll": "PHerc0841",
+      "volume_id": "20250821151531",
+      "z_range": [
+        13680,
+        14171
+      ],
+      "note": "TRAIN PHerc0841_s1 r0=1536 c0=2560"
+    },
+    {
+      "scroll": "PHerc0841",
+      "volume_id": "20250821151531",
+      "z_range": [
+        14545,
+        15064
+      ],
+      "note": "TRAIN PHerc0841_s1 r0=2560 c0=2560"
+    },
+    {
+      "scroll": "PHerc0841",
+      "volume_id": "20250821151531",
+      "z_range": [
+        14406,
+        14961
+      ],
+      "note": "TRAIN PHerc0841_s1 r0=2560 c0=1536"
+    },
+    {
+      "scroll": "PHerc0841",
+      "volume_id": "20250821151531",
+      "z_range": [
+        13930,
+        14478
+      ],
+      "note": "TRAIN PHerc0841_s2 r0=1024 c0=2048"
+    },
+    {
+      "scroll": "PHerc0841",
+      "volume_id": "20250821151531",
+      "z_range": [
+        13837,
+        14376
+      ],
+      "note": "TRAIN PHerc0841_s2 r0=1024 c0=1536"
+    },
+    {
+      "scroll": "PHerc0841",
+      "volume_id": "20250821151531",
+      "z_range": [
+        15187,
+        15756
+      ],
+      "note": "TRAIN PHerc0841_s2 r0=2560 c0=3072"
+    },
+    {
+      "scroll": "PHerc0800",
+      "volume_id": "20250521135224",
+      "z_range": [
+        11638,
+        12147
+      ],
+      "note": "VAL PHerc0800_s0 r0=1024 c0=512"
+    },
+    {
+      "scroll": "PHerc0800",
+      "volume_id": "20250521135224",
+      "z_range": [
+        11589,
+        12096
+      ],
+      "note": "VAL PHerc0800_s1 r0=1024 c0=512"
+    },
+    {
+      "scroll": "PHerc0800",
+      "volume_id": "20250521135224",
+      "z_range": [
+        11975,
+        12506
+      ],
+      "note": "VAL PHerc0800_s2 r0=512 c0=1024"
+    },
+    {
+      "scroll": "PHerc0139",
+      "volume_id": "20250728140407",
+      "z_range": [
+        3069,
+        3583
+      ],
+      "note": "TRAIN PHerc0139_w040 (human) r0=640 c0=6784"
+    },
+    {
+      "scroll": "PHerc0139",
+      "volume_id": "20250728140407",
+      "z_range": [
+        4476,
+        5038
+      ],
+      "note": "TRAIN PHerc0139_w040 (human) r0=2176 c0=1920"
+    },
+    {
+      "scroll": "PHerc0139",
+      "volume_id": "20250728140407",
+      "z_range": [
+        7674,
+        8140
+      ],
+      "note": "TRAIN PHerc0139_w040 (human) r0=5504 c0=2816"
+    },
+    {
+      "scroll": "PHerc0139",
+      "volume_id": "20250728140407",
+      "z_range": [
+        4378,
+        4922
+      ],
+      "note": "TRAIN PHerc0139_w040 (human) r0=2176 c0=2688"
+    },
+    {
+      "scroll": "PHerc0139",
+      "volume_id": "20250728140407",
+      "z_range": [
+        4203,
+        4748
+      ],
+      "note": "TRAIN PHerc0139_w041 (human) r0=1792 c0=1536"
+    },
+    {
+      "scroll": "PHerc0139",
+      "volume_id": "20250728140407",
+      "z_range": [
+        4284,
+        4784
+      ],
+      "note": "TRAIN PHerc0139_w041 (human) r0=1792 c0=512"
+    },
+    {
+      "scroll": "PHerc0139",
+      "volume_id": "20250728140407",
+      "z_range": [
+        7331,
+        7823
+      ],
+      "note": "TRAIN PHerc0139_w041 (human) r0=5120 c0=4224"
+    },
+    {
+      "scroll": "PHerc0139",
+      "volume_id": "20250728140407",
+      "z_range": [
+        4139,
+        4693
+      ],
+      "note": "TRAIN PHerc0139_w041 (human) r0=1792 c0=2048"
+    },
+    {
+      "scroll": "PHerc0139",
+      "volume_id": "20250728140407",
+      "z_range": [
+        6268,
+        6779
+      ],
+      "note": "TRAIN PHerc0139_w044 (human) r0=3968 c0=3840"
+    },
+    {
+      "scroll": "PHerc0139",
+      "volume_id": "20250728140407",
+      "z_range": [
+        6010,
+        6524
+      ],
+      "note": "TRAIN PHerc0139_w044 (human) r0=3712 c0=3200"
+    },
+    {
+      "scroll": "PHerc0139",
+      "volume_id": "20250728140407",
+      "z_range": [
+        6649,
+        7166
+      ],
+      "note": "TRAIN PHerc0139_w044 (human) r0=4352 c0=3200"
+    },
+    {
+      "scroll": "PHerc0139",
+      "volume_id": "20250728140407",
+      "z_range": [
+        6673,
+        7174
+      ],
+      "note": "TRAIN PHerc0139_w044 (human) r0=4352 c0=1920"
+    },
+    {
+      "scroll": "PHerc0139",
+      "volume_id": "20250728140407",
+      "z_range": [
+        3486,
+        4033
+      ],
+      "note": "VAL PHerc0139_w035 (human) r0=768 c0=1152"
+    },
+    {
+      "scroll": "PHerc0139",
+      "volume_id": "20250728140407",
+      "z_range": [
+        4764,
+        5267
+      ],
+      "note": "VAL PHerc0139_w035 (human) r0=2176 c0=2304"
+    },
+    {
+      "scroll": "PHerc0211",
+      "volume_id": "20250821151803",
+      "z_range": [
+        7890,
+        8529
+      ],
+      "note": "TEST PHerc0211 cropA (Phase 1 exact) r0=400 c0=3900"
+    },
+    {
+      "scroll": "PHerc0211",
+      "volume_id": "20250821151803",
+      "z_range": [
+        8494,
+        9001
+      ],
+      "note": "TEST PHerc0211 cropB (Phase 2 exact) r0=1024 c0=4096"
+    },
+    {
+      "scroll": "PHerc0139",
+      "volume_id": "20250728140407",
+      "z_range": [
+        4322,
+        4956
+      ],
+      "note": "TEST PHerc0139 w039 (Phase 1 exact, human) r0=4300 c0=2400"
+    },
+    {
+      "scroll": "PHerc1447",
+      "volume_id": "20250521151220",
+      "z_range": [
+        11339,
+        11895
+      ],
+      "note": "TRAIN NEGMINE PHerc1447_w058 r0=1024 c0=4608"
+    },
+    {
+      "scroll": "PHerc1447",
+      "volume_id": "20250521151220",
+      "z_range": [
+        13573,
+        14005
+      ],
+      "note": "TRAIN NEGMINE PHerc1447_w058 r0=3072 c0=7168"
+    },
+    {
+      "scroll": "PHerc1447",
+      "volume_id": "20250521151220",
+      "z_range": [
+        13005,
+        13526
+      ],
+      "note": "TRAIN NEGMINE PHerc1447_w060 r0=2560 c0=6656"
+    },
+    {
+      "scroll": "PHerc1447",
+      "volume_id": "20250521151220",
+      "z_range": [
+        13469,
+        13920
+      ],
+      "note": "TRAIN NEGMINE PHerc1447_w060 r0=3072 c0=6656"
+    },
+    {
+      "scroll": "PHerc1447",
+      "volume_id": "20250521151220",
+      "z_range": [
+        11497,
+        12016
+      ],
+      "note": "TRAIN NEGMINE PHerc1447_w060 r0=1024 c0=1536"
+    },
+    {
+      "scroll": "PHerc1447",
+      "volume_id": "20250521151220",
+      "z_range": [
+        13705,
+        14238
+      ],
+      "note": "TRAIN NEGMINE PHerc1447_w062 r0=3584 c0=5632"
+    },
+    {
+      "scroll": "PHerc1447",
+      "volume_id": "20250521151220",
+      "z_range": [
+        13206,
+        13647
+      ],
+      "note": "TRAIN NEGMINE PHerc1447_w062 r0=3072 c0=3072"
+    },
+    {
+      "scroll": "PHerc1447",
+      "volume_id": "20250521151220",
+      "z_range": [
+        13185,
+        13647
+      ],
+      "note": "TRAIN NEGMINE PHerc1447_w062 r0=3072 c0=3584"
+    },
+    {
+      "scroll": "PHerc0841",
+      "volume_id": "20250427234848",
+      "z_range": [
+        13065,
+        13585
+      ],
+      "note": "TRAIN NEGMINE PHerc0841_w00 r0=512 c0=2048"
+    },
+    {
+      "scroll": "PHerc0841",
+      "volume_id": "20250427234848",
+      "z_range": [
+        13969,
+        14506
+      ],
+      "note": "TRAIN NEGMINE PHerc0841_w00 r0=1536 c0=2048"
+    },
+    {
+      "scroll": "PHerc0841",
+      "volume_id": "20250427234848",
+      "z_range": [
+        13425,
+        13964
+      ],
+      "note": "TRAIN NEGMINE PHerc0841_s1 r0=1536 c0=3584"
+    },
+    {
+      "scroll": "PHerc0841",
+      "volume_id": "20250427234848",
+      "z_range": [
+        14065,
+        14591
+      ],
+      "note": "TRAIN NEGMINE PHerc0841_s1 r0=2048 c0=2048"
+    },
+    {
+      "scroll": "PHerc0841",
+      "volume_id": "20250427234848",
+      "z_range": [
+        15622,
+        16099
+      ],
+      "note": "TRAIN NEGMINE PHerc0841_s2 r0=3072 c0=1024"
+    },
+    {
+      "scroll": "PHerc0139",
+      "volume_id": "20250728140407",
+      "z_range": [
+        6171,
+        6671
+      ],
+      "note": "TRAIN NEGMINE PHerc0139_w040 (human) r0=3968 c0=2176"
+    }
+  ]
+}

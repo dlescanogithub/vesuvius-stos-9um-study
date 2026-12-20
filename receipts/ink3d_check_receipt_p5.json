@@ -1,0 +1,1090 @@
+{
+  "limits": [
+    "reserved start is floor(2*Z/3) of the listed volume's level-0 z size, a conservative reading of 'the highest 1/3 of that listed volume's z-voxel range'; the organisers' boundary is authoritative",
+    "another scan of the same physical region is only checked through a published catalog registration; without one the region is unknown",
+    "regions are compared by z only; a tifxyz meta.json bbox covers the whole mesh",
+    "profile checks rely on published training lists; 'clear' means no Grand Prize scroll (or no reserved z-range) in the documented data, not an audit of the weights"
+  ],
+  "regions": {
+    "counts": {
+      "clear": 54,
+      "overlap (reserved region)": 0,
+      "unknown": 0
+    },
+    "flag": "clear",
+    "limits": [
+      "reserved start is floor(2*Z/3) of the listed volume's level-0 z size, a conservative reading of 'the highest 1/3 of that listed volume's z-voxel range'; the organisers' boundary is authoritative",
+      "another scan of the same physical region is only checked through a published catalog registration; without one the region is unknown",
+      "regions are compared by z only; a tifxyz meta.json bbox covers the whole mesh",
+      "profile checks rely on published training lists; 'clear' means no Grand Prize scroll (or no reserved z-range) in the documented data, not an audit of the weights"
+    ],
+    "regions": [
+      {
+        "flag": "clear",
+        "frame": "listed volume",
+        "grand_prize_volume": "20250521151220",
+        "margin_slices": 2420,
+        "note": "z 13286..13777 leaves 2420 slices before the reserved range z >= 16198 of 20250521151220",
+        "region": {
+          "level": 0,
+          "note": "TRAIN PHerc1447_w058 r0=3072 c0=2048",
+          "scroll": "PHerc1447",
+          "volume_id": "20250521151220",
+          "z_range": [
+            13286,
+            13778
+          ]
+        },
+        "reserved_z": [
+          16198,
+          24297
+        ],
+        "status": false,
+        "z_in_listed_volume": [
+          13286,
+          13778
+        ]
+      },
+      {
+        "flag": "clear",
+        "frame": "listed volume",
+        "grand_prize_volume": "20250521151220",
+        "margin_slices": 1867,
+        "note": "z 13787..14330 leaves 1867 slices before the reserved range z >= 16198 of 20250521151220",
+        "region": {
+          "level": 0,
+          "note": "TRAIN PHerc1447_w058 r0=3584 c0=1536",
+          "scroll": "PHerc1447",
+          "volume_id": "20250521151220",
+          "z_range": [
+            13787,
+            14331
+          ]
+        },
+        "reserved_z": [
+          16198,
+          24297
+        ],
+        "status": false,
+        "z_in_listed_volume": [
+          13787,
+          14331
+        ]
+      },
+      {
+        "flag": "clear",
+        "frame": "listed volume",
+        "grand_prize_volume": "20250521151220",
+        "margin_slices": 2484,
+        "note": "z 13263..13713 leaves 2484 slices before the reserved range z >= 16198 of 20250521151220",
+        "region": {
+          "level": 0,
+          "note": "TRAIN PHerc1447_w058 r0=3072 c0=3072",
+          "scroll": "PHerc1447",
+          "volume_id": "20250521151220",
+          "z_range": [
+            13263,
+            13714
+          ]
+        },
+        "reserved_z": [
+          16198,
+          24297
+        ],
+        "status": false,
+        "z_in_listed_volume": [
+          13263,
+          13714
+        ]
+      },
+      {
+        "flag": "clear",
+        "frame": "listed volume",
+        "grand_prize_volume": "20250521151220",
+        "margin_slices": 2189,
+        "note": "z 13396..14008 leaves 2189 slices before the reserved range z >= 16198 of 20250521151220",
+        "region": {
+          "level": 0,
+          "note": "TRAIN PHerc1447_w058 r0=3072 c0=1024",
+          "scroll": "PHerc1447",
+          "volume_id": "20250521151220",
+          "z_range": [
+            13396,
+            14009
+          ]
+        },
+        "reserved_z": [
+          16198,
+          24297
+        ],
+        "status": false,
+        "z_in_listed_volume": [
+          13396,
+          14009
+        ]
+      },
+      {
+        "flag": "clear",
+        "frame": "listed volume",
+        "grand_prize_volume": "20250521151220",
+        "margin_slices": 2300,
+        "note": "z 13306..13897 leaves 2300 slices before the reserved range z >= 16198 of 20250521151220",
+        "region": {
+          "level": 0,
+          "note": "TRAIN PHerc1447_w060 r0=3072 c0=1536",
+          "scroll": "PHerc1447",
+          "volume_id": "20250521151220",
+          "z_range": [
+            13306,
+            13898
+          ]
+        },
+        "reserved_z": [
+          16198,
+          24297
+        ],
+        "status": false,
+        "z_in_listed_volume": [
+          13306,
+          13898
+        ]
+      },
+      {
+        "flag": "clear",
+        "frame": "listed volume",
+        "grand_prize_volume": "20250521151220",
+        "margin_slices": 3910,
+        "note": "z 11788..12287 leaves 3910 slices before the reserved range z >= 16198 of 20250521151220",
+        "region": {
+          "level": 0,
+          "note": "TRAIN PHerc1447_w060 r0=1536 c0=3072",
+          "scroll": "PHerc1447",
+          "volume_id": "20250521151220",
+          "z_range": [
+            11788,
+            12288
+          ]
+        },
+        "reserved_z": [
+          16198,
+          24297
+        ],
+        "status": false,
+        "z_in_listed_volume": [
+          11788,
+          12288
+        ]
+      },
+      {
+        "flag": "clear",
+        "frame": "listed volume",
+        "grand_prize_volume": "20250521151220",
+        "margin_slices": 4416,
+        "note": "z 11292..11781 leaves 4416 slices before the reserved range z >= 16198 of 20250521151220",
+        "region": {
+          "level": 0,
+          "note": "TRAIN PHerc1447_w060 r0=1024 c0=3584",
+          "scroll": "PHerc1447",
+          "volume_id": "20250521151220",
+          "z_range": [
+            11292,
+            11782
+          ]
+        },
+        "reserved_z": [
+          16198,
+          24297
+        ],
+        "status": false,
+        "z_in_listed_volume": [
+          11292,
+          11782
+        ]
+      },
+      {
+        "flag": "clear",
+        "frame": "listed volume",
+        "grand_prize_volume": "20250521151220",
+        "margin_slices": 3485,
+        "note": "z 12227..12712 leaves 3485 slices before the reserved range z >= 16198 of 20250521151220",
+        "region": {
+          "level": 0,
+          "note": "TRAIN PHerc1447_w062 r0=2048 c0=3584",
+          "scroll": "PHerc1447",
+          "volume_id": "20250521151220",
+          "z_range": [
+            12227,
+            12713
+          ]
+        },
+        "reserved_z": [
+          16198,
+          24297
+        ],
+        "status": false,
+        "z_in_listed_volume": [
+          12227,
+          12713
+        ]
+      },
+      {
+        "flag": "clear",
+        "frame": "listed volume",
+        "grand_prize_volume": "20250521151220",
+        "margin_slices": 2998,
+        "note": "z 12706..13199 leaves 2998 slices before the reserved range z >= 16198 of 20250521151220",
+        "region": {
+          "level": 0,
+          "note": "TRAIN PHerc1447_w062 r0=2560 c0=3584",
+          "scroll": "PHerc1447",
+          "volume_id": "20250521151220",
+          "z_range": [
+            12706,
+            13200
+          ]
+        },
+        "reserved_z": [
+          16198,
+          24297
+        ],
+        "status": false,
+        "z_in_listed_volume": [
+          12706,
+          13200
+        ]
+      },
+      {
+        "flag": "clear",
+        "frame": "listed volume",
+        "grand_prize_volume": "20250521151220",
+        "margin_slices": 3485,
+        "note": "z 12235..12712 leaves 3485 slices before the reserved range z >= 16198 of 20250521151220",
+        "region": {
+          "level": 0,
+          "note": "TRAIN PHerc1447_w062 r0=2048 c0=3072",
+          "scroll": "PHerc1447",
+          "volume_id": "20250521151220",
+          "z_range": [
+            12235,
+            12713
+          ]
+        },
+        "reserved_z": [
+          16198,
+          24297
+        ],
+        "status": false,
+        "z_in_listed_volume": [
+          12235,
+          12713
+        ]
+      },
+      {
+        "flag": "clear",
+        "note": "PHerc0841 is not a Grand Prize scroll: no reserved region",
+        "region": {
+          "level": 0,
+          "note": "TRAIN PHerc0841_w00 r0=2048 c0=2560",
+          "scroll": "PHerc0841",
+          "volume_id": "20250821151531",
+          "z_range": [
+            14477,
+            14970
+          ]
+        },
+        "status": false
+      },
+      {
+        "flag": "clear",
+        "note": "PHerc0841 is not a Grand Prize scroll: no reserved region",
+        "region": {
+          "level": 0,
+          "note": "TRAIN PHerc0841_w00 r0=2048 c0=3072",
+          "scroll": "PHerc0841",
+          "volume_id": "20250821151531",
+          "z_range": [
+            14316,
+            14893
+          ]
+        },
+        "status": false
+      },
+      {
+        "flag": "clear",
+        "note": "PHerc0841 is not a Grand Prize scroll: no reserved region",
+        "region": {
+          "level": 0,
+          "note": "TRAIN PHerc0841_w00 r0=3072 c0=3072",
+          "scroll": "PHerc0841",
+          "volume_id": "20250821151531",
+          "z_range": [
+            15164,
+            15755
+          ]
+        },
+        "status": false
+      },
+      {
+        "flag": "clear",
+        "note": "PHerc0841 is not a Grand Prize scroll: no reserved region",
+        "region": {
+          "level": 0,
+          "note": "TRAIN PHerc0841_w00 r0=2560 c0=3072",
+          "scroll": "PHerc0841",
+          "volume_id": "20250821151531",
+          "z_range": [
+            14753,
+            15335
+          ]
+        },
+        "status": false
+      },
+      {
+        "flag": "clear",
+        "note": "PHerc0841 is not a Grand Prize scroll: no reserved region",
+        "region": {
+          "level": 0,
+          "note": "TRAIN PHerc0841_s1 r0=1536 c0=2560",
+          "scroll": "PHerc0841",
+          "volume_id": "20250821151531",
+          "z_range": [
+            13680,
+            14171
+          ]
+        },
+        "status": false
+      },
+      {
+        "flag": "clear",
+        "note": "PHerc0841 is not a Grand Prize scroll: no reserved region",
+        "region": {
+          "level": 0,
+          "note": "TRAIN PHerc0841_s1 r0=2560 c0=2560",
+          "scroll": "PHerc0841",
+          "volume_id": "20250821151531",
+          "z_range": [
+            14545,
+            15064
+          ]
+        },
+        "status": false
+      },
+      {
+        "flag": "clear",
+        "note": "PHerc0841 is not a Grand Prize scroll: no reserved region",
+        "region": {
+          "level": 0,
+          "note": "TRAIN PHerc0841_s1 r0=2560 c0=1536",
+          "scroll": "PHerc0841",
+          "volume_id": "20250821151531",
+          "z_range": [
+            14406,
+            14961
+          ]
+        },
+        "status": false
+      },
+      {
+        "flag": "clear",
+        "note": "PHerc0841 is not a Grand Prize scroll: no reserved region",
+        "region": {
+          "level": 0,
+          "note": "TRAIN PHerc0841_s2 r0=1024 c0=2048",
+          "scroll": "PHerc0841",
+          "volume_id": "20250821151531",
+          "z_range": [
+            13930,
+            14478
+          ]
+        },
+        "status": false
+      },
+      {
+        "flag": "clear",
+        "note": "PHerc0841 is not a Grand Prize scroll: no reserved region",
+        "region": {
+          "level": 0,
+          "note": "TRAIN PHerc0841_s2 r0=1024 c0=1536",
+          "scroll": "PHerc0841",
+          "volume_id": "20250821151531",
+          "z_range": [
+            13837,
+            14376
+          ]
+        },
+        "status": false
+      },
+      {
+        "flag": "clear",
+        "note": "PHerc0841 is not a Grand Prize scroll: no reserved region",
+        "region": {
+          "level": 0,
+          "note": "TRAIN PHerc0841_s2 r0=2560 c0=3072",
+          "scroll": "PHerc0841",
+          "volume_id": "20250821151531",
+          "z_range": [
+            15187,
+            15756
+          ]
+        },
+        "status": false
+      },
+      {
+        "flag": "clear",
+        "frame": "listed volume",
+        "grand_prize_volume": "20250521135224",
+        "margin_slices": 4051,
+        "note": "z 11638..12146 leaves 4051 slices before the reserved range z >= 16198 of 20250521135224",
+        "region": {
+          "level": 0,
+          "note": "VAL PHerc0800_s0 r0=1024 c0=512",
+          "scroll": "PHerc0800",
+          "volume_id": "20250521135224",
+          "z_range": [
+            11638,
+            12147
+          ]
+        },
+        "reserved_z": [
+          16198,
+          24298
+        ],
+        "status": false,
+        "z_in_listed_volume": [
+          11638,
+          12147
+        ]
+      },
+      {
+        "flag": "clear",
+        "frame": "listed volume",
+        "grand_prize_volume": "20250521135224",
+        "margin_slices": 4102,
+        "note": "z 11589..12095 leaves 4102 slices before the reserved range z >= 16198 of 20250521135224",
+        "region": {
+          "level": 0,
+          "note": "VAL PHerc0800_s1 r0=1024 c0=512",
+          "scroll": "PHerc0800",
+          "volume_id": "20250521135224",
+          "z_range": [
+            11589,
+            12096
+          ]
+        },
+        "reserved_z": [
+          16198,
+          24298
+        ],
+        "status": false,
+        "z_in_listed_volume": [
+          11589,
+          12096
+        ]
+      },
+      {
+        "flag": "clear",
+        "frame": "listed volume",
+        "grand_prize_volume": "20250521135224",
+        "margin_slices": 3692,
+        "note": "z 11975..12505 leaves 3692 slices before the reserved range z >= 16198 of 20250521135224",
+        "region": {
+          "level": 0,
+          "note": "VAL PHerc0800_s2 r0=512 c0=1024",
+          "scroll": "PHerc0800",
+          "volume_id": "20250521135224",
+          "z_range": [
+            11975,
+            12506
+          ]
+        },
+        "reserved_z": [
+          16198,
+          24298
+        ],
+        "status": false,
+        "z_in_listed_volume": [
+          11975,
+          12506
+        ]
+      },
+      {
+        "flag": "clear",
+        "note": "PHerc0139 is not a Grand Prize scroll: no reserved region",
+        "region": {
+          "level": 0,
+          "note": "TRAIN PHerc0139_w040 (human) r0=640 c0=6784",
+          "scroll": "PHerc0139",
+          "volume_id": "20250728140407",
+          "z_range": [
+            3069,
+            3583
+          ]
+        },
+        "status": false
+      },
+      {
+        "flag": "clear",
+        "note": "PHerc0139 is not a Grand Prize scroll: no reserved region",
+        "region": {
+          "level": 0,
+          "note": "TRAIN PHerc0139_w040 (human) r0=2176 c0=1920",
+          "scroll": "PHerc0139",
+          "volume_id": "20250728140407",
+          "z_range": [
+            4476,
+            5038
+          ]
+        },
+        "status": false
+      },
+      {
+        "flag": "clear",
+        "note": "PHerc0139 is not a Grand Prize scroll: no reserved region",
+        "region": {
+          "level": 0,
+          "note": "TRAIN PHerc0139_w040 (human) r0=5504 c0=2816",
+          "scroll": "PHerc0139",
+          "volume_id": "20250728140407",
+          "z_range": [
+            7674,
+            8140
+          ]
+        },
+        "status": false
+      },
+      {
+        "flag": "clear",
+        "note": "PHerc0139 is not a Grand Prize scroll: no reserved region",
+        "region": {
+          "level": 0,
+          "note": "TRAIN PHerc0139_w040 (human) r0=2176 c0=2688",
+          "scroll": "PHerc0139",
+          "volume_id": "20250728140407",
+          "z_range": [
+            4378,
+            4922
+          ]
+        },
+        "status": false
+      },
+      {
+        "flag": "clear",
+        "note": "PHerc0139 is not a Grand Prize scroll: no reserved region",
+        "region": {
+          "level": 0,
+          "note": "TRAIN PHerc0139_w041 (human) r0=1792 c0=1536",
+          "scroll": "PHerc0139",
+          "volume_id": "20250728140407",
+          "z_range": [
+            4203,
+            4748
+          ]
+        },
+        "status": false
+      },
+      {
+        "flag": "clear",
+        "note": "PHerc0139 is not a Grand Prize scroll: no reserved region",
+        "region": {
+          "level": 0,
+          "note": "TRAIN PHerc0139_w041 (human) r0=1792 c0=512",
+          "scroll": "PHerc0139",
+          "volume_id": "20250728140407",
+          "z_range": [
+            4284,
+            4784
+          ]
+        },
+        "status": false
+      },
+      {
+        "flag": "clear",
+        "note": "PHerc0139 is not a Grand Prize scroll: no reserved region",
+        "region": {
+          "level": 0,
+          "note": "TRAIN PHerc0139_w041 (human) r0=5120 c0=4224",
+          "scroll": "PHerc0139",
+          "volume_id": "20250728140407",
+          "z_range": [
+            7331,
+            7823
+          ]
+        },
+        "status": false
+      },
+      {
+        "flag": "clear",
+        "note": "PHerc0139 is not a Grand Prize scroll: no reserved region",
+        "region": {
+          "level": 0,
+          "note": "TRAIN PHerc0139_w041 (human) r0=1792 c0=2048",
+          "scroll": "PHerc0139",
+          "volume_id": "20250728140407",
+          "z_range": [
+            4139,
+            4693
+          ]
+        },
+        "status": false
+      },
+      {
+        "flag": "clear",
+        "note": "PHerc0139 is not a Grand Prize scroll: no reserved region",
+        "region": {
+          "level": 0,
+          "note": "TRAIN PHerc0139_w044 (human) r0=3968 c0=3840",
+          "scroll": "PHerc0139",
+          "volume_id": "20250728140407",
+          "z_range": [
+            6268,
+            6779
+          ]
+        },
+        "status": false
+      },
+      {
+        "flag": "clear",
+        "note": "PHerc0139 is not a Grand Prize scroll: no reserved region",
+        "region": {
+          "level": 0,
+          "note": "TRAIN PHerc0139_w044 (human) r0=3712 c0=3200",
+          "scroll": "PHerc0139",
+          "volume_id": "20250728140407",
+          "z_range": [
+            6010,
+            6524
+          ]
+        },
+        "status": false
+      },
+      {
+        "flag": "clear",
+        "note": "PHerc0139 is not a Grand Prize scroll: no reserved region",
+        "region": {
+          "level": 0,
+          "note": "TRAIN PHerc0139_w044 (human) r0=4352 c0=3200",
+          "scroll": "PHerc0139",
+          "volume_id": "20250728140407",
+          "z_range": [
+            6649,
+            7166
+          ]
+        },
+        "status": false
+      },
+      {
+        "flag": "clear",
+        "note": "PHerc0139 is not a Grand Prize scroll: no reserved region",
+        "region": {
+          "level": 0,
+          "note": "TRAIN PHerc0139_w044 (human) r0=4352 c0=1920",
+          "scroll": "PHerc0139",
+          "volume_id": "20250728140407",
+          "z_range": [
+            6673,
+            7174
+          ]
+        },
+        "status": false
+      },
+      {
+        "flag": "clear",
+        "note": "PHerc0139 is not a Grand Prize scroll: no reserved region",
+        "region": {
+          "level": 0,
+          "note": "VAL PHerc0139_w035 (human) r0=768 c0=1152",
+          "scroll": "PHerc0139",
+          "volume_id": "20250728140407",
+          "z_range": [
+            3486,
+            4033
+          ]
+        },
+        "status": false
+      },
+      {
+        "flag": "clear",
+        "note": "PHerc0139 is not a Grand Prize scroll: no reserved region",
+        "region": {
+          "level": 0,
+          "note": "VAL PHerc0139_w035 (human) r0=2176 c0=2304",
+          "scroll": "PHerc0139",
+          "volume_id": "20250728140407",
+          "z_range": [
+            4764,
+            5267
+          ]
+        },
+        "status": false
+      },
+      {
+        "flag": "clear",
+        "frame": "listed volume",
+        "grand_prize_volume": "20250821151803",
+        "margin_slices": 4415,
+        "note": "z 7890..8528 leaves 4415 slices before the reserved range z >= 12944 of 20250821151803",
+        "region": {
+          "level": 0,
+          "note": "TEST PHerc0211 cropA (Phase 1 exact) r0=400 c0=3900",
+          "scroll": "PHerc0211",
+          "volume_id": "20250821151803",
+          "z_range": [
+            7890,
+            8529
+          ]
+        },
+        "reserved_z": [
+          12944,
+          19416
+        ],
+        "status": false,
+        "z_in_listed_volume": [
+          7890,
+          8529
+        ]
+      },
+      {
+        "flag": "clear",
+        "frame": "listed volume",
+        "grand_prize_volume": "20250821151803",
+        "margin_slices": 3943,
+        "note": "z 8494..9000 leaves 3943 slices before the reserved range z >= 12944 of 20250821151803",
+        "region": {
+          "level": 0,
+          "note": "TEST PHerc0211 cropB (Phase 2 exact) r0=1024 c0=4096",
+          "scroll": "PHerc0211",
+          "volume_id": "20250821151803",
+          "z_range": [
+            8494,
+            9001
+          ]
+        },
+        "reserved_z": [
+          12944,
+          19416
+        ],
+        "status": false,
+        "z_in_listed_volume": [
+          8494,
+          9001
+        ]
+      },
+      {
+        "flag": "clear",
+        "note": "PHerc0139 is not a Grand Prize scroll: no reserved region",
+        "region": {
+          "level": 0,
+          "note": "TEST PHerc0139 w039 (Phase 1 exact, human) r0=4300 c0=2400",
+          "scroll": "PHerc0139",
+          "volume_id": "20250728140407",
+          "z_range": [
+            4322,
+            4956
+          ]
+        },
+        "status": false
+      },
+      {
+        "flag": "clear",
+        "frame": "listed volume",
+        "grand_prize_volume": "20250521151220",
+        "margin_slices": 4303,
+        "note": "z 11339..11894 leaves 4303 slices before the reserved range z >= 16198 of 20250521151220",
+        "region": {
+          "level": 0,
+          "note": "TRAIN NEGMINE PHerc1447_w058 r0=1024 c0=4608",
+          "scroll": "PHerc1447",
+          "volume_id": "20250521151220",
+          "z_range": [
+            11339,
+            11895
+          ]
+        },
+        "reserved_z": [
+          16198,
+          24297
+        ],
+        "status": false,
+        "z_in_listed_volume": [
+          11339,
+          11895
+        ]
+      },
+      {
+        "flag": "clear",
+        "frame": "listed volume",
+        "grand_prize_volume": "20250521151220",
+        "margin_slices": 2193,
+        "note": "z 13573..14004 leaves 2193 slices before the reserved range z >= 16198 of 20250521151220",
+        "region": {
+          "level": 0,
+          "note": "TRAIN NEGMINE PHerc1447_w058 r0=3072 c0=7168",
+          "scroll": "PHerc1447",
+          "volume_id": "20250521151220",
+          "z_range": [
+            13573,
+            14005
+          ]
+        },
+        "reserved_z": [
+          16198,
+          24297
+        ],
+        "status": false,
+        "z_in_listed_volume": [
+          13573,
+          14005
+        ]
+      },
+      {
+        "flag": "clear",
+        "frame": "listed volume",
+        "grand_prize_volume": "20250521151220",
+        "margin_slices": 2672,
+        "note": "z 13005..13525 leaves 2672 slices before the reserved range z >= 16198 of 20250521151220",
+        "region": {
+          "level": 0,
+          "note": "TRAIN NEGMINE PHerc1447_w060 r0=2560 c0=6656",
+          "scroll": "PHerc1447",
+          "volume_id": "20250521151220",
+          "z_range": [
+            13005,
+            13526
+          ]
+        },
+        "reserved_z": [
+          16198,
+          24297
+        ],
+        "status": false,
+        "z_in_listed_volume": [
+          13005,
+          13526
+        ]
+      },
+      {
+        "flag": "clear",
+        "frame": "listed volume",
+        "grand_prize_volume": "20250521151220",
+        "margin_slices": 2278,
+        "note": "z 13469..13919 leaves 2278 slices before the reserved range z >= 16198 of 20250521151220",
+        "region": {
+          "level": 0,
+          "note": "TRAIN NEGMINE PHerc1447_w060 r0=3072 c0=6656",
+          "scroll": "PHerc1447",
+          "volume_id": "20250521151220",
+          "z_range": [
+            13469,
+            13920
+          ]
+        },
+        "reserved_z": [
+          16198,
+          24297
+        ],
+        "status": false,
+        "z_in_listed_volume": [
+          13469,
+          13920
+        ]
+      },
+      {
+        "flag": "clear",
+        "frame": "listed volume",
+        "grand_prize_volume": "20250521151220",
+        "margin_slices": 4182,
+        "note": "z 11497..12015 leaves 4182 slices before the reserved range z >= 16198 of 20250521151220",
+        "region": {
+          "level": 0,
+          "note": "TRAIN NEGMINE PHerc1447_w060 r0=1024 c0=1536",
+          "scroll": "PHerc1447",
+          "volume_id": "20250521151220",
+          "z_range": [
+            11497,
+            12016
+          ]
+        },
+        "reserved_z": [
+          16198,
+          24297
+        ],
+        "status": false,
+        "z_in_listed_volume": [
+          11497,
+          12016
+        ]
+      },
+      {
+        "flag": "clear",
+        "frame": "listed volume",
+        "grand_prize_volume": "20250521151220",
+        "margin_slices": 1960,
+        "note": "z 13705..14237 leaves 1960 slices before the reserved range z >= 16198 of 20250521151220",
+        "region": {
+          "level": 0,
+          "note": "TRAIN NEGMINE PHerc1447_w062 r0=3584 c0=5632",
+          "scroll": "PHerc1447",
+          "volume_id": "20250521151220",
+          "z_range": [
+            13705,
+            14238
+          ]
+        },
+        "reserved_z": [
+          16198,
+          24297
+        ],
+        "status": false,
+        "z_in_listed_volume": [
+          13705,
+          14238
+        ]
+      },
+      {
+        "flag": "clear",
+        "frame": "listed volume",
+        "grand_prize_volume": "20250521151220",
+        "margin_slices": 2551,
+        "note": "z 13206..13646 leaves 2551 slices before the reserved range z >= 16198 of 20250521151220",
+        "region": {
+          "level": 0,
+          "note": "TRAIN NEGMINE PHerc1447_w062 r0=3072 c0=3072",
+          "scroll": "PHerc1447",
+          "volume_id": "20250521151220",
+          "z_range": [
+            13206,
+            13647
+          ]
+        },
+        "reserved_z": [
+          16198,
+          24297
+        ],
+        "status": false,
+        "z_in_listed_volume": [
+          13206,
+          13647
+        ]
+      },
+      {
+        "flag": "clear",
+        "frame": "listed volume",
+        "grand_prize_volume": "20250521151220",
+        "margin_slices": 2551,
+        "note": "z 13185..13646 leaves 2551 slices before the reserved range z >= 16198 of 20250521151220",
+        "region": {
+          "level": 0,
+          "note": "TRAIN NEGMINE PHerc1447_w062 r0=3072 c0=3584",
+          "scroll": "PHerc1447",
+          "volume_id": "20250521151220",
+          "z_range": [
+            13185,
+            13647
+          ]
+        },
+        "reserved_z": [
+          16198,
+          24297
+        ],
+        "status": false,
+        "z_in_listed_volume": [
+          13185,
+          13647
+        ]
+      },
+      {
+        "flag": "clear",
+        "note": "PHerc0841 is not a Grand Prize scroll: no reserved region",
+        "region": {
+          "level": 0,
+          "note": "TRAIN NEGMINE PHerc0841_w00 r0=512 c0=2048",
+          "scroll": "PHerc0841",
+          "volume_id": "20250427234848",
+          "z_range": [
+            13065,
+            13585
+          ]
+        },
+        "status": false
+      },
+      {
+        "flag": "clear",
+        "note": "PHerc0841 is not a Grand Prize scroll: no reserved region",
+        "region": {
+          "level": 0,
+          "note": "TRAIN NEGMINE PHerc0841_w00 r0=1536 c0=2048",
+          "scroll": "PHerc0841",
+          "volume_id": "20250427234848",
+          "z_range": [
+            13969,
+            14506
+          ]
+        },
+        "status": false
+      },
+      {
+        "flag": "clear",
+        "note": "PHerc0841 is not a Grand Prize scroll: no reserved region",
+        "region": {
+          "level": 0,
+          "note": "TRAIN NEGMINE PHerc0841_s1 r0=1536 c0=3584",
+          "scroll": "PHerc0841",
+          "volume_id": "20250427234848",
+          "z_range": [
+            13425,
+            13964
+          ]
+        },
+        "status": false
+      },
+      {
+        "flag": "clear",
+        "note": "PHerc0841 is not a Grand Prize scroll: no reserved region",
+        "region": {
+          "level": 0,
+          "note": "TRAIN NEGMINE PHerc0841_s1 r0=2048 c0=2048",
+          "scroll": "PHerc0841",
+          "volume_id": "20250427234848",
+          "z_range": [
+            14065,
+            14591
+          ]
+        },
+        "status": false
+      },
+      {
+        "flag": "clear",
+        "note": "PHerc0841 is not a Grand Prize scroll: no reserved region",
+        "region": {
+          "level": 0,
+          "note": "TRAIN NEGMINE PHerc0841_s2 r0=3072 c0=1024",
+          "scroll": "PHerc0841",
+          "volume_id": "20250427234848",
+          "z_range": [
+            15622,
+            16099
+          ]
+        },
+        "status": false
+      },
+      {
+        "flag": "clear",
+        "note": "PHerc0139 is not a Grand Prize scroll: no reserved region",
+        "region": {
+          "level": 0,
+          "note": "TRAIN NEGMINE PHerc0139_w040 (human) r0=3968 c0=2176",
+          "scroll": "PHerc0139",
+          "volume_id": "20250728140407",
+          "z_range": [
+            6171,
+            6671
+          ]
+        },
+        "status": false
+      }
+    ],
+    "rules": "https://scrollprize.org/prizes",
+    "status": false
+  },
+  "rules": "https://scrollprize.org/prizes"
+}

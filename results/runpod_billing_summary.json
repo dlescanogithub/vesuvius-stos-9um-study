@@ -1,0 +1,43 @@
+{
+  "note": "RunPod GPU cost per phase. Phase 3 settled cost includes delayed billing after teardown. total_cost_usd is the verified cumulative spend across Phases 1-5 (USD 1.62), which also includes small between-run charges (storage / delayed billing).",
+  "phases": [
+    {
+      "phase": "phase1_signal_test",
+      "gpu_type": "RTX 4090",
+      "duration_sec": 449,
+      "cost_usd": 0.0643
+    },
+    {
+      "phase": "phase2_run1_uncalibrated_distill",
+      "gpu_type": "A40",
+      "duration_sec": 1375.3,
+      "cost_usd": 0.1852
+    },
+    {
+      "phase": "phase2_run2_calibrated_distill",
+      "gpu_type": "A40",
+      "duration_sec": 1568.9,
+      "cost_usd": 0.2246
+    },
+    {
+      "phase": "phase3_hybrid_2teacher_human",
+      "gpu_type": "A40",
+      "duration_sec": 2978.8,
+      "cost_usd": 0.5164
+    },
+    {
+      "phase": "phase4_two_stage_sharp_hybrid",
+      "gpu_type": "A40",
+      "duration_sec": 1936.7,
+      "cost_usd": 0.3141
+    },
+    {
+      "phase": "phase5_negmine_pure_bce",
+      "gpu_type": "A40",
+      "duration_sec": 1318.8,
+      "cost_usd": 0.1939
+    }
+  ],
+  "sum_phase_costs_usd": 1.4985,
+  "total_cost_usd": 1.62
+}

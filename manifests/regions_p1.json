@@ -1,0 +1,22 @@
+{
+  "regions": [
+    {
+      "scroll": "PHerc0211",
+      "volume_id": "20250821151803",
+      "z_range": [7890, 8529],
+      "note": "PHerc0211 seg 20261028201525-crop1711-lines123-v9, 512x512 crop r0=400 c0=3900"
+    },
+    {
+      "scroll": "PHerc1447",
+      "volume_id": "20250521151220",
+      "z_range": [13226, 13817],
+      "note": "PHerc1447 seg 20260928183143-w058, 512x512 crop r0=3000 c0=2000"
+    },
+    {
+      "scroll": "PHerc0139",
+      "volume_id": "20250728140407",
+      "z_range": [4322, 4956],
+      "note": "PHerc0139 seg 20260302000000-w039, 512x512 crop r0=4300 c0=2400 (human inklabels)"
+    }
+  ]
+}
