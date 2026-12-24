@@ -23,7 +23,7 @@ All three test regions and the 2.5D reference model (`ink_9um@reader-v3`) were v
 
 ## 2. Quantitative Results (512×512 Allowed-Region Crops)
 
-### PHerc0211 (Grand Prize, 9.362 µm, vs `reader-v3` > 160; pos rate = 19.6%)
+### PHerc0211 (Grand Prize, 9.362 µm, vs `reader-v3` > 160; pos rate = 19.6% on the 600×600 label crop starting at the same (r0, c0); 13.1% on the evaluated 512×512 crop)
 | Variant | Upsample | `spacing_V` | TTA | Windows | Time | ROC-AUC (`d=0`) | AP (`d=0`) | Best Dice | Best IoU | Pearson `r` | ROC-AUC (`±1 nrm`) | `pred_mean` |
 |---|---:|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | `native_raw` | 1.00× | 1.00 | No | 292 | 2.9s | **0.5850** | **0.1748** | 0.2405 | 0.1367 | 0.1759 | **0.5829** | 0.0471 |
@@ -33,7 +33,7 @@ All three test regions and the 2.5D reference model (`ink_9um@reader-v3`) were v
 | `upsample_cdf_2.5x` | 2.50× | 1.00 | No | 1,397 | 8.5s | 0.4775 | 0.1223 | 0.1948 | 0.1079 | −0.0362 | 0.4797 | 0.0020 |
 | `upsample_cdf_tta` | 3.90× | 1.00 | 4-flip | 3,153 | 54.8s | 0.4928 | 0.1331 | 0.2028 | 0.1128 | −0.0226 | 0.4992 | 0.0046 |
 
-### PHerc1447 (Grand Prize, 8.640 µm, vs `reader-v3` > 160; pos rate = 21.3%)
+### PHerc1447 (Grand Prize, 8.640 µm, vs `reader-v3` > 160; pos rate = 21.3% on the 600×600 label crop starting at the same (r0, c0); 27.3% on the evaluated 512×512 crop)
 | Variant | Upsample | `spacing_V` | TTA | Windows | Time | ROC-AUC (`d=0`) | AP (`d=0`) | Best Dice | Best IoU | Pearson `r` | ROC-AUC (`±1 nrm`) | `pred_mean` |
 |---|---:|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | `native_raw` | 1.00× | 1.00 | No | 272 | 2.3s | 0.5074 | 0.2904 | 0.3637 | 0.2223 | 0.0358 | 0.5143 | 0.0260 |
@@ -43,7 +43,7 @@ All three test regions and the 2.5D reference model (`ink_9um@reader-v3`) were v
 | `upsample_cdf_2.5x` | 2.50× | 1.00 | No | 1,265 | 7.7s | 0.4733 | 0.2550 | 0.3359 | 0.2018 | −0.0327 | 0.4745 | 0.0029 |
 | `upsample_cdf_tta` | 3.60× | 1.00 | 4-flip | 2,502 | 43.7s | 0.5199 | 0.2940 | 0.3663 | 0.2242 | 0.0211 | 0.5235 | 0.0033 |
 
-### PHerc0139 (Non-GP, 9.362 µm, vs Human Ink Labels on `supervision > 0`; pos rate = 33.6%)
+### PHerc0139 (Non-GP, 9.362 µm, vs Human Ink Labels on `supervision > 0`; pos rate = 33.6% on the 600×600 label crop starting at the same (r0, c0); 35.0% on the evaluated 512×512 crop)
 | Variant | Upsample | `spacing_V` | TTA | Windows | Time | ROC-AUC (`d=0`) | AP (`d=0`) | Best Dice | Best IoU | ROC-AUC (`±1 nrm`) | AP (`±1 nrm`) | `pred_mean` |
 |---|---:|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | `native_raw` | 1.00× | 1.00 | No | 260 | 2.2s | 0.5333 | 0.3734 | 0.4198 | 0.2657 | 0.5492 | 0.3901 | 0.0053 |

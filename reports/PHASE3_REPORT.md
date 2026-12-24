@@ -22,7 +22,7 @@ Training: `stos` initialised from the public 9 µm checkpoint, input upsampled 2
 
 ## 2. Apples-to-apples results (surface d0; AUC / AP / best Dice)
 
-All Phase 3 rows come from `phase3/metrics_p3.json` and share the same inference run and the same references. The Phase 2 rows come from the saved `phase2/preds/*.npy`, re-scored with the Phase 3 references and masks. They reproduce the Phase 2 report exactly, so the references are identical across phases. One caveat: the zero-shot baseline is not bit-identical between the Phase 2 and Phase 3 runs. Spearman between the two zero-shot 1× maps is 0.78–0.87. The AUC moves by up to ±0.03 (cropA 0.611 → 0.596, cropB 0.688 → 0.712, w039 0.499 → 0.532). So differences below ~0.03 AUC are within run-to-run noise.
+All Phase 3 rows come from `phase3/metrics_p3.json` and share the same inference run and the same references. The Phase 2 rows come from the saved `phase2/preds/*.npy`, re-scored with the Phase 3 references and masks. They reproduce the Phase 2 report exactly for AUC and AP, so the references are identical across phases. This does not hold for the best Dice on w039 in the two Phase 2 rows below: best Dice depends on the threshold grid searched, and Phase 3 searches quantiles 0.45–0.99 (55 steps) while Phase 2 searched 0.50–0.99 (50 steps). One caveat: the zero-shot baseline is not bit-identical between the Phase 2 and Phase 3 runs. Spearman between the two zero-shot 1× maps is 0.78–0.87. The AUC moves by up to ±0.03 (cropA 0.611 → 0.596, cropB 0.688 → 0.712, w039 0.499 → 0.532). So differences below ~0.03 AUC are within run-to-run noise.
 
 ### Held-out PHerc0211 cropA (reader-v3 reference)
 | Model | AUC | AP | Dice |
@@ -53,8 +53,8 @@ All Phase 3 rows come from `phase3/metrics_p3.json` and share the same inference
 |---|---|---|---|
 | Zero-shot stos 1× | 0.532 | 0.410 | 0.452 |
 | Zero-shot stos 2× | 0.677 | 0.578 | 0.545 |
-| Phase 2 best cal_2x_full_raw | 0.662 | 0.528 | 0.531 |
-| Phase 2 best cal_2x_full_raw + TTA-4 | 0.649 | 0.520 | 0.519 |
+| Phase 2 best cal_2x_full_raw | 0.662 | 0.528 | 0.531 (best over the 0.45–0.99 grid; 0.522 on the Phase 2 grid 0.50–0.99) |
+| Phase 2 best cal_2x_full_raw + TTA-4 | 0.649 | 0.520 | 0.519 (best over the 0.45–0.99 grid; 0.510 on the Phase 2 grid 0.50–0.99) |
 | **P3 hybrid BCE** | **0.708** | **0.585** | **0.559** |
 | P3 hybrid BCE, ±1-normal max | **0.719** | **0.592** | **0.572** |
 | P3 hybrid focal+Dice | 0.700 | 0.574 | 0.557 |

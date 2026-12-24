@@ -1,0 +1,10 @@
+# Tested with Python 3.12 on CPU (Linux x86_64).
+numpy==2.5.5
+scipy==1.18.1
+torch==2.16.0
+zarr==3.4.2
+fsspec==2026.9.0
+tifffile==2026.12.12
+pillow==13.0.0
+requests==2.34.2
+aiohttp==3.14.5  # needed by fsspec to stream https zarr URLs

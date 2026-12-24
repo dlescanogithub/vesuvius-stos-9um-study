@@ -23,7 +23,7 @@ All Phase 4 rows come from `results/metrics_p4.json`; Phase 2 and Phase 3 rows w
 | Model | ROC-AUC | AP | Best Dice | `p10` / `p50` / `p90` |
 |---|---:|---:|---:|---|
 | Zero-shot `stos` 2× (P4 run) | 0.6768 | 0.5776 | 0.5448 | 0.001 / **0.015** / 0.304 |
-| Phase 2 `cal_2x_full_raw` + TTA-4 | 0.6485 | 0.5203 | 0.5196 | 0.544 / 0.736 / 0.876 |
+| Phase 2 `cal_2x_full_raw` + TTA-4 | 0.6485 | 0.5203 | 0.5196 (best over the 0.45–0.99 grid; 0.5101 on the Phase 2 grid 0.50–0.99) | 0.544 / 0.736 / 0.876 |
 | Phase 3 `hybrid_bce` | 0.7077 | **0.5846** | 0.5590 | 0.565 / 0.737 / 0.892 |
 | Phase 3 `hybrid_focal_dice` + TTA-4 *(P3 val-picked)* | 0.6803 | 0.5552 | 0.5438 | 0.566 / 0.651 / 0.759 |
 | Phase 4 Stage 1 (`p4_stage1_sharp_hybrid`) | 0.6936 | 0.5643 | 0.5510 | 0.339 / 0.547 / 0.761 |
@@ -58,11 +58,11 @@ All Phase 4 rows come from `results/metrics_p4.json`; Phase 2 and Phase 3 rows w
 ### Unseen Cross-Scroll Validation (mean over crops, `d0`)
 | Model | `PHerc0800` (3 crops) AUC / AP / Dice / `p50` | `PHerc0139 w035` (2 crops, human) AUC / AP / Dice / `p50` |
 |---|---|---|
-| Zero-shot 2× | 0.6660 / 0.2704 / 0.3357 / 0.0057 | 0.5543 / 0.3647 / 0.4351 / 0.0060 |
-| Phase 4 Stage 1 | 0.7317 / 0.3158 / 0.3981 / 0.6063 | 0.5518 / 0.3779 / 0.4351 / 0.5450 |
-| Phase 4 Stage 1 + TTA-4 | 0.7444 / 0.3204 / 0.4009 / 0.6190 | 0.5773 / 0.4057 / 0.4487 / 0.5395 |
-| Phase 4 Stage 2 | 0.7435 / 0.3195 / 0.4071 / 0.6663 | 0.5621 / 0.3900 / 0.4425 / 0.5825 |
-| **Phase 4 Stage 2 + TTA-4** | **0.7541** / **0.3233** / **0.4063** / 0.6793 | **0.5896** / **0.4175** / **0.4578** / 0.5805 |
+| Zero-shot 2× | 0.6660 / 0.2704 / 0.3357 / 0.0055 | 0.5543 / 0.3647 / 0.4351 / 0.0062 |
+| Phase 4 Stage 1 | 0.7317 / 0.3158 / 0.3981 / 0.6067 | 0.5518 / 0.3779 / 0.4351 / 0.5448 |
+| Phase 4 Stage 1 + TTA-4 | 0.7444 / 0.3204 / 0.4009 / 0.6190 | 0.5773 / 0.4057 / 0.4487 / 0.5396 |
+| Phase 4 Stage 2 | 0.7435 / 0.3195 / 0.4071 / 0.6663 | 0.5620 / 0.3900 / 0.4425 / 0.5827 |
+| **Phase 4 Stage 2 + TTA-4** | **0.7541** / **0.3233** / **0.4063** / 0.6793 | **0.5896** / **0.4175** / **0.4578** / 0.5807 |
 
 ## 4. Background Calibration (`p50`) & Honest Visual Assessment
 

@@ -1,0 +1,138 @@
+{
+ "test_0139_w039": {
+  "seg": "PHerc0139_w039",
+  "ct_shape": [
+   673,
+   706,
+   396
+  ],
+  "origin_zyx": [
+   4256,
+   3117,
+   4094
+  ],
+  "n_eval": 169131,
+  "pos_rate": 0.3507872595798523,
+  "ref_type": "human_labels",
+  "ref_matches_phase4": true
+ },
+ "va_0139_w035_0": {
+  "seg": "PHerc0139_w035",
+  "ct_shape": [
+   691,
+   495,
+   577
+  ],
+  "origin_zyx": [
+   3417,
+   2406,
+   3669
+  ],
+  "n_eval": 222218,
+  "pos_rate": 0.2719941678891899,
+  "ref_type": "human_labels",
+  "ref_matches_phase4": true
+ },
+ "va_0139_w035_1": {
+  "seg": "PHerc0139_w035",
+  "ct_shape": [
+   646,
+   638,
+   502
+  ],
+  "origin_zyx": [
+   4696,
+   3469,
+   3849
+  ],
+  "n_eval": 163247,
+  "pos_rate": 0.364312973592164,
+  "ref_type": "human_labels",
+  "ref_matches_phase4": true
+ },
+ "test_0211_cropA": {
+  "seg": "PHerc0211_test",
+  "ct_shape": [
+   687,
+   511,
+   563
+  ],
+  "origin_zyx": [
+   7824,
+   3425,
+   2671
+  ],
+  "n_eval": 262144,
+  "pos_rate": 0.13071060180664062,
+  "ref_type": "reader_v3",
+  "ref_matches_phase4": true
+ },
+ "test_0211_cropB": {
+  "seg": "PHerc0211_test",
+  "ct_shape": [
+   655,
+   473,
+   630
+  ],
+  "origin_zyx": [
+   8421,
+   3233,
+   2767
+  ],
+  "n_eval": 262144,
+  "pos_rate": 0.117523193359375,
+  "ref_type": "reader_v3",
+  "ref_matches_phase4": true
+ },
+ "va_0800_s0_0": {
+  "seg": "PHerc0800_s0",
+  "ct_shape": [
+   652,
+   660,
+   441
+  ],
+  "origin_zyx": [
+   11563,
+   5634,
+   3060
+  ],
+  "n_eval": 262144,
+  "pos_rate": 0.15006256103515625,
+  "ref_type": "consensus_2t",
+  "ref_matches_phase4": true
+ },
+ "va_0800_s1_0": {
+  "seg": "PHerc0800_s1",
+  "ct_shape": [
+   650,
+   642,
+   465
+  ],
+  "origin_zyx": [
+   11514,
+   5760,
+   3153
+  ],
+  "n_eval": 262144,
+  "pos_rate": 0.19131088256835938,
+  "ref_type": "consensus_2t",
+  "ref_matches_phase4": true
+ },
+ "va_0800_s2_0": {
+  "seg": "PHerc0800_s2",
+  "ct_shape": [
+   675,
+   532,
+   644
+  ],
+  "origin_zyx": [
+   11900,
+   6236,
+   3281
+  ],
+  "n_eval": 262144,
+  "pos_rate": 0.06814193725585938,
+  "ref_type": "consensus_2t",
+  "ref_matches_phase4": true
+ }
+}
