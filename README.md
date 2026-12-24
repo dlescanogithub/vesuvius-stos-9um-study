@@ -10,6 +10,8 @@ A 3D ink model for **~9 µm** Vesuvius Challenge scans, plus the reproducible st
 Requirements: Python >= 3.12. Tested on CPU with Python 3.12 and 3.13 (Linux x86_64).
 
 ```bash
+git clone https://github.com/dlescanogithub/vesuvius-stos-9um-study.git
+cd vesuvius-stos-9um-study
 pip install -r requirements-infer.txt
 ```
 
@@ -67,7 +69,7 @@ GPU runs through `infer_9um.py` have not been tested.
 
 **Crop size changes the map.** The sliding windows are chosen from the surface points inside the selected crop, so a 128x128 run does not give exactly the same pixels as the same area inside a 512x512 run. To reproduce the study numbers, use `--size 512` with the study's `--r0` and `--c0`.
 
-**Notebook.** [notebooks/stos_9um_inference_colab.ipynb](notebooks/stos_9um_inference_colab.ipynb) ([open in Colab](https://colab.research.google.com/github/dlescanogithub/vesuvius-stos-9um-study/blob/main/notebooks/stos_9um_inference_colab.ipynb)) installs the requirements, streams the small w039 crop and shows the map. It was run locally on CPU with Python 3.13. It has not yet been run in Colab itself, and its `git clone` step has not been tested against GitHub.
+**Notebook.** [notebooks/stos_9um_inference_colab.ipynb](notebooks/stos_9um_inference_colab.ipynb) ([open in Colab](https://colab.research.google.com/github/dlescanogithub/vesuvius-stos-9um-study/blob/main/notebooks/stos_9um_inference_colab.ipynb)) installs the requirements, streams the small w039 crop and shows the map. It was run locally on CPU with Python 3.13. It ran from top to bottom in Google Colab on the free CPU runtime (2026-12-24), in about 8 minutes. During installation, pip prints dependency-conflict messages about `numba` and `datasets`; the notebook still runs to the end.
 
 **Tests.** `python -m unittest discover -s tests -v` runs the tests on synthetic data only. No scroll data or downloaded weights are needed.
 
